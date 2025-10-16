@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_vertical"
+    android:background="#ffffff"  tools:context=".Login_Activity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido al paraiso"
+        android:textSize="30sp"
+        android:gravity="center"
+        android:textColor="@android:color/black" android:layout_marginBottom="32dp"/>
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="correo"
+        android:textColorHint="#010101" android:textColor="@android:color/black" android:inputType="textEmailAddress"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="contraseña"
+        android:textColorHint="#010101" android:textColor="@android:color/black" android:inputType="textPassword"
+        android:layout_marginBottom="16dp"/>
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CREAR CUENTA"
+        android:backgroundTint="#85C1E9" android:textColor="@android:color/black"
+        android:layout_marginBottom="8dp"/>
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="INICIAR SESIÓN"
+        android:backgroundTint="#FFC5D3" android:textColor="@android:color/black"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnRecover"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="¿Olvidaste tu Contraseña?"
+        android:textColor="@android:color/white" android:padding="0dp"/>
+
+</LinearLayout>
